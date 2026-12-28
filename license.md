@@ -188,4 +188,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Enshrouded · Updated 2026-12-27 · Shared under the MIT License*
+*Enshrouded · Updated 2026-12-28 · Shared under the MIT License*
